@@ -1,0 +1,14 @@
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.AssemblyInfoInputs.cache
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.AssemblyInfo.cs
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\Masif\Masif\bin\Debug\net6.0\Masif.exe
+C:\Users\Kondr\source\repos\Masif\Masif\bin\Debug\net6.0\Masif.deps.json
+C:\Users\Kondr\source\repos\Masif\Masif\bin\Debug\net6.0\Masif.runtimeconfig.json
+C:\Users\Kondr\source\repos\Masif\Masif\bin\Debug\net6.0\Masif.dll
+C:\Users\Kondr\source\repos\Masif\Masif\bin\Debug\net6.0\Masif.pdb
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.dll
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\refint\Masif.dll
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.pdb
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\Masif.genruntimeconfig.cache
+C:\Users\Kondr\source\repos\Masif\Masif\obj\Debug\net6.0\ref\Masif.dll
